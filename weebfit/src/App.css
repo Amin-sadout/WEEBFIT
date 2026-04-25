@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+html { scroll-behavior: smooth; }
+* { font-family: "Poppins", sans-serif; }
+span { font-family: inherit; font-weight: inherit; }
+
+.orangeShadow { box-shadow: 4px 4px 0 0 #F47521; }
+.orangeShadow:hover { transform: translate(-3px, -3px); box-shadow: 6px 6px 0 0 #F47521; }
